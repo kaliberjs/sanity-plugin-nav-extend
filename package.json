@@ -2,6 +2,7 @@
   "name": "@kaliber/sanity-plugin-nav-extend",
   "version": "3.0.0",
   "description": "Extends the nav bar of Sanity Studio",
+  "type": "module",
   "sideEffects": false,
   "publishConfig": {
     "access": "public"
@@ -25,19 +26,22 @@
     "package.json",
     "readme.md"
   ],
+  "engines": {
+    "node": ">=22.12"
+  },
   "devDependencies": {
     "@kaliber/eslint-plugin": "^2.1.2",
     "@kaliber/stylelint-plugin": "^2.1.1"
   },
   "peerDependencies": {
-    "@sanity/icons": "^5.2.1",
-    "@sanity/ui": "^4.0.0",
-    "react": "^19.0.0",
-    "react-rx": "^5.1.1",
+    "react": "^19.2.2",
+    "react-rx": "^7.1.0",
     "rxjs": "^7.8.2",
-    "sanity": "^6.0.0"
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "dependencies": {
-    "groq": "^6.0.0"
+    "@sanity/icons": "^5.2.1",
+    "@sanity/ui": "^4.4.16",
+    "groq": "^7.0.0"
   }
 }
