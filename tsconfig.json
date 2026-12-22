@@ -4,17 +4,18 @@
   },
   "include": ["./src/**/*", "./types/**/*"],
   "compilerOptions": {
-    "moduleResolution": "node",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
     "resolveJsonModule": true,
     "allowSyntheticDefaultImports": true,
     "lib": ["dom", "esnext"],
     "jsx": "react",
-    "baseUrl": ".",
+    "strict": false,
     "allowJs": true,
     "checkJs": true,
     "noEmit": true,
     "paths": {
-      "*": ["ts/node_modules/*"]
+      "*": ["./ts/node_modules/*"]
     }
   }
 }
